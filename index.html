@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MiroThinker Analysis — 编程 × 金融 深度评估</title>
+<style>
+:root {
+  --bg: #0F172A;
+  --sur: #1E293B;
+  --sur2: #263147;
+  --bdr: #334155;
+  --tx: #F1F5F9;
+  --txm: #94A3B8;
+  --acc: #7C3AED;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--bg);
+  color: var(--tx);
+  font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.title {
+  font-size: 42px;
+  font-weight: 800;
+  margin-bottom: 8px;
+  background: linear-gradient(135deg, #7C3AED, #60A5FA);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.subtitle {
+  font-size: 16px;
+  color: var(--txm);
+  margin-bottom: 24px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  margin-bottom: 60px;
+}
+
+.domain-card {
+  background: linear-gradient(135deg, rgba(124, 58, 237, 0.05), rgba(96, 165, 250, 0.05));
+  border: 1px solid var(--bdr);
+  border-radius: 16px;
+  padding: 48px 32px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.domain-card:hover {
+  border-color: var(--acc);
+  background: linear-gradient(135deg, rgba(124, 58, 237, 0.1), rgba(96, 165, 250, 0.1));
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px rgba(124, 58, 237, 0.1);
+}
+
+.domain-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--txm);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 16px;
+}
+
+.domain-heading {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.domain-heading::after {
+  content: '→';
+  font-size: 24px;
+  transition: transform 0.3s ease;
+}
+
+.domain-card:hover .domain-heading::after {
+  transform: translateX(4px);
+}
+
+.domain-desc {
+  font-size: 13px;
+  color: var(--txm);
+  line-height: 1.8;
+  margin-top: 16px;
+}
+
+.footer {
+  text-align: center;
+  padding: 40px 20px;
+  border-top: 1px solid var(--bdr);
+  color: var(--txm);
+  font-size: 12px;
+}
+
+.footer-meta {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  
+  .title {
+    font-size: 32px;
+  }
+  
+  .domain-card {
+    padding: 32px 24px;
+  }
+  
+  .domain-heading {
+    font-size: 22px;
+  }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div class="header">
+    <div class="title">MiroThinker Analysis</div>
+    <div class="subtitle">Domain Pattern Recognition & Comparative Evaluation</div>
+  </div>
+
+  <div class="grid">
+    <a href="programming_analysis.html" class="domain-card">
+      <div>
+        <div class="domain-label">编程领域 · 10 Queries</div>
+        <div class="domain-heading">编程领域分析</div>
+        <div class="domain-desc">
+          技术深度、工程可落地、准确性。从分布式系统调试到性能优化，h1/v17/mini 在复杂技术问题上的决策能力评估。
+        </div>
+      </div>
+    </a>
+
+    <a href="finance_analysis.html" class="domain-card">
+      <div>
+        <div class="domain-label">金融领域 · 10 Queries</div>
+        <div class="domain-heading">金融领域分析</div>
+        <div class="domain-desc">
+          分析系统性、认知诚实度、数据基础。从流动性风险到投资叙事，h1/v17/mini 在高度不确定性下的分析能力评估。
+        </div>
+      </div>
+    </a>
+  </div>
+
+  <div class="footer">
+    <div class="footer-meta">
+      <span>7 Models Compared</span>
+      <span>·</span>
+      <span>3 Evaluation Dimensions</span>
+      <span>·</span>
+      <span>4 Case Studies</span>
+      <span>·</span>
+      <span>Generated 2026-04-15</span>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

@@ -9,7 +9,7 @@
 ```
 /
 ├── index.html                      # 首页导航（域选择界面）
-├── programming_analysis.html       # 编程领域详细分析
+├── programming_analysis.html       # 程序员详细分析
 ├── finance_analysis.html           # 金融领域详细分析
 ├── model_analysis.html             # 原始完整分析（可选）
 └── README.md                       # 本文档
@@ -23,7 +23,7 @@
 
 ### 多维度评估框架
 
-#### 编程领域（10题）
+#### 程序员（10题）
 | 维度 | 说明 | 关键指标 |
 |------|------|---------|
 | 技术深度 | 底层机制与根因追踪能力 | 官方 issue 追踪、原理系统性、边界覆盖 |
@@ -93,7 +93,7 @@
 | 文件 | 大小 | 说明 |
 |------|------|------|
 | index.html | 4.1 KB | 首页导航，两个领域的选择卡片 |
-| programming_analysis.html | 393 KB | 编程领域完整分析（Pattern + 2 案例） |
+| programming_analysis.html | 393 KB | 程序员完整分析（Pattern + 2 案例） |
 | finance_analysis.html | 510 KB | 金融领域完整分析（Pattern + 2 案例） |
 | model_analysis.html | 909 KB | 原始完整版（包含编程+金融全部内容） |
 
@@ -126,7 +126,7 @@
 
 ## 🎯 关键发现
 
-### 编程领域
+### 程序员
 - **MiroThinker v17/mini** 在技术深度和稳定性上与 GPT 平行（仅差 0.2 分）
 - **v17 更强**在原理系统性（Q33 Qdrant 得 8.424 全场#1）
 - **mini 更强**在稳定性（std=0.186，任何题都不会极端低分）
